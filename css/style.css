@@ -315,6 +315,7 @@ a:hover { opacity: 0.8; }
 
 .primary-nav {
     display: block;
+    margin-left: 3rem;
 }
 
 .mobile-nav-toggle {

@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     if (savedTheme) {
         htmlElement.setAttribute('data-theme', savedTheme);
-    } else if (prefersDark) {
+    } else {
         htmlElement.setAttribute('data-theme', 'dark');
     }
 
