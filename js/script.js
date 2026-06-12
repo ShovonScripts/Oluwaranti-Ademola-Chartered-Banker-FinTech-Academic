@@ -64,6 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const subtitleTitles = [
         'Chartered Banker',
         'FinTech Academic',
+        'Business Consultant',
         'Learning & Development Consultant',
         'Global Educator',
         'Banking Strategist'

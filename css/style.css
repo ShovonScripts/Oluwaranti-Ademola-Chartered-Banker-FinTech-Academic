@@ -896,6 +896,12 @@ a:hover { opacity: 0.8; }
     animation-delay: -1.4s;
 }
 
+.badge-acib {
+    bottom: 10%;
+    right: -40px;
+    animation-delay: -3.2s;
+}
+
 [data-theme="light"] .hero-section::before {
     background:
         radial-gradient(circle at 12% 12%, rgba(201, 168, 76, 0.2), transparent 44%),
